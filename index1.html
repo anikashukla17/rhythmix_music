@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhythmix</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img src="rlogo-Picsart-BackgroundRemover.png" alt="Rhythmix">Rhythmix</li>
+            <li>Home</li>
+            <li>About</li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="index2.html" class="gradient-btn" >Explore</a>
+            <button class="gradient-btn" onclick="openModal()">Login</button>
+         </div>
+    </nav>
+     <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>Login</h2>
+        <input type="email" placeholder="Email ID" />
+        <input type="password" placeholder="Password" />
+        <button class="modal-btn">Login</button>
+        </div>
+     </div>
+
+    <div class="container">
+        <div class="songList">
+            <h1>A SONG FOR THE SOUL,</h1>
+            <h1>A MOMENT FOR THE HEART.</h1>
+            <div class="songItemContainer">
+                <div class="songItem">
+                    <img src="covers/1.jpg" alt="1">
+                    <span class="songName">Perfect</span>
+                     <span class="songlistplay"><span class="timestamp">05:34
+                   <i id="0" class="fa-regular  songItemPlay fa-circle-play fa-1x" style="color: #000000;"> </i></span>
+                </span>
+            
+                </div>
+                <div class="songItem">
+                    <img src="covers/2.jpg" alt="1">
+                    <span class="songName">TRAP-Cartel</span>
+                     <span class="songlistplay"><span class="timestamp">05:34
+                   <i id="1" class="fa-regular  songItemPlay fa-circle-play fa-1x" style="color: #000000;"></i></span>
+                </span>
+            
+                </div>
+                <div class="songItem">
+                    <img src="covers/3.jpg" alt="1">
+                    <span class="songName">THEY MAD</span>
+                     <span class="songlistplay"><span class="timestamp">05:34
+                   <i id="2" class="fa-regular  songItemPlay fa-circle-play fa-1x" style="color: #000000;"></i></span>
+                </span>
+            
+                </div>
+                <div class="songItem">
+                    <img src="covers/4.jpg" alt="1">
+                    <span class="songName">Rick the Kid</span>
+                     <span class="songlistplay"><span class="timestamp">05:34
+                   <i id="3" class="fa-regular  songItemPlay fa-circle-play fa-1x" style="color: #000000;"></i></span>
+                </span>
+            
+                </div>
+                <div class="songItem">
+                    <img src="covers/5.jpg" alt="1">
+                    <span class="songName">Deja Vu</span>
+                     <span class="songlistplay"><span class="timestamp">05:34
+                   <i id="4" class="fa-regular  songItemPlay fa-circle-play fa-1x" style="color: #000000;"></i></span>
+                </span>
+            
+                </div>
+                <div class="songItem">
+                    <img src="covers/6.jpeg" alt="1">
+                    <span class="songName">Still With You</span>
+                     <span class="songlistplay"><span class="timestamp">05:34
+                   <i id="5" class="fa-regular  songItemPlay fa-circle-play fa-1x" style="color: #000000;"></i></span>
+                </span>
+            
+                </div>
+                <div class="songItem">
+                    <img src="covers/7.jpg" alt="1">
+                    <span class="songName">BACK IT UP</span>
+                     <span class="songlistplay"><span class="timestamp">05:34
+                   <i id="6" class="fa-regular  songItemPlay fa-circle-play fa-1x" style="color: #000000;"></i></span>
+                </span>
+            
+                </div>
+                <div class="songItem">
+                    <img src="covers/8.jpeg" alt="1">
+                    <span class="songName">Sweet Night</span>
+                     <span class="songlistplay"><span class="timestamp">05:34
+                   <i id="7" class="fa-regular  songItemPlay fa-circle-play fa-1x" style="color: #000000;"></i></span>
+                </span>
+            
+                </div>
+                <div class="songItem">
+                    <img src="covers/9.jpg" alt="1">
+                    <span class="songName">Sigma</span>
+                     <span class="songlistplay"><span class="timestamp">05:34
+                   <i id="8" class="fa-regular  songItemPlay fa-circle-play fa-1x" style="color: #000000;"></i></span>
+                </span>
+            
+                </div>
+                <div class="songItem">
+                    <img src="covers/10.jpg" alt="1">
+                    <span class="songName">True Love</span>
+                     <span class="songlistplay"><span class="timestamp">05:34
+                   <i id="9" class="fa-regular  songItemPlay fa-circle-play fa-1x" style="color: #000000;"></i></span>
+                </span>
+            
+                </div>
+            </div>
+        </div>
+        <div class="songBanner"></div>
+    </div>
+
+
+    <div class="bottom">
+        <input type="range" name="range" id="myProgressBar" min="0" value="0" max="100">
+        <div class="icons">
+            <!-- fontawesome icons -->
+            <i class="fa-solid fa-backward fa-3x" style="color: #ffffff;" id="previous"></i>
+            <i class="fa-regular fa-circle-play fa-3x" style="color: #ffffff;" id="masterPlay"></i>
+            <i class="fa-solid fa-forward fa-3x" style="color: #ffffff;"id="next"></i>
+        </div>
+        <div class="songInfo">
+            <img src="playing.gif" width="42px" alt="" id="gif"><span id="masterSongName">Perfect</span>
+        </div>
+    </div>
+    <script src="https://kit.fontawesome.com/4548bd718c.js" crossorigin="anonymous"></script>
+    <script src="script1.js"></script>
+</body>
+</html>
